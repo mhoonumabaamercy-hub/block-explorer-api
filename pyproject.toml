@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "block-explorer-api"
+version = "0.3.0"
+description = "Unified client for Etherscan, Blockscout, and compatible block explorers"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Daniel Mercer"}]
+dependencies = ["httpx>=0.25.0"]
