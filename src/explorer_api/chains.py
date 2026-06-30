@@ -19,3 +19,4 @@ def get_explorer(chain_id: int) -> dict | None:
 
 def supported_chains() -> list[int]:
     return list(EXPLORERS.keys())
+
